@@ -2,16 +2,16 @@
     "2027-01-13": {
         "deal": "Pizza and Burger",
         "description": "20 percent off pizza, and buy one get one free on burgers",
-        "where": "Makslams"
+        "location": "Makslams"
     },
     "2027-01-12": {
         "deal": "Chinese",
         "description": "15 percent off Chinese food",
-        "where": "wok n roll"
+        "location": "wok n roll"
     },
     "2026-12-13": {
         "deal": "Tacos",
         "description": "2 for 1 tacos all next week",
-        "where": "catalyst"
+        "location": "catalyst"
     }
 }
